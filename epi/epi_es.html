@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=900">
+<title>Tus EPI según tu vehículo · FLiiTS</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+@page{margin:0}
+html,body{background:#f5f6f8}
+body{font-family:'Inter','Noto Sans Arabic',sans-serif;color:#15181d;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+[dir=rtl] body,[dir=rtl] .page{font-family:'Noto Sans Arabic','Inter',sans-serif}
+bdi{unicode-bidi:isolate;white-space:nowrap}
+.page{width:900px;height:1320px;padding:48px 48px 48px;display:flex;flex-direction:column;background:#f5f6f8;overflow:hidden;margin:0 auto}
+header{display:flex;justify-content:space-between;align-items:flex-start;padding-bottom:18px;border-bottom:3px solid #15181d;position:relative}
+.eyebrow{font-family:'Space Grotesk','Noto Kufi Arabic',sans-serif;color:#c8102e;font-weight:700;font-size:14px;letter-spacing:2.2px;text-transform:uppercase;margin-top:2px}
+[dir=rtl] .eyebrow{letter-spacing:0;font-size:15px}
+h1{font-family:'Space Grotesk','Noto Kufi Arabic',sans-serif;font-weight:700;font-size:53px;letter-spacing:-1px;line-height:1.05;margin-top:10px}
+[dir=rtl] h1{letter-spacing:0;font-size:44px;line-height:1.35;margin-top:8px}
+.sub{font-size:16.5px;line-height:1.45;color:#4b5058;max-width:520px;margin-top:9px}
+.seal{width:90px;height:90px;border-radius:50%;background:#c8102e;color:#fff;display:flex;align-items:center;justify-content:center;flex:none;margin-top:46px}
+.seal svg{width:38px;height:38px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:31px;margin-top:30px}
+section{display:flex;flex-direction:column;gap:15px}
+.colh{height:63px;border-radius:9px;color:#fff;display:flex;align-items:center;gap:13px;padding:0 20px;font-family:'Space Grotesk','Noto Kufi Arabic',sans-serif;font-weight:700;font-size:26px;letter-spacing:.3px}
+.colh svg{width:33px;height:26px}
+.colh.dark{background:#15181d}.colh.red{background:#c8102e}
+.card{background:#fff;border:2px solid #e4e6ea;border-radius:12px;padding:16px 18px 15px;display:flex;gap:16px}
+.ic{width:46px;height:46px;border-radius:50%;background:#fbe4e7;color:#c8102e;display:flex;align-items:center;justify-content:center;flex:none}
+.ic svg{width:24px;height:24px}
+.cb{flex:1;min-width:0}
+h3{font-family:'Space Grotesk','Noto Kufi Arabic',sans-serif;font-weight:700;font-size:21px;line-height:1.2;margin-top:3px}
+[dir=rtl] h3{font-size:19px;line-height:1.4;margin-top:0}
+.badge{display:inline-block;font-size:11.5px;font-weight:700;border-radius:20px;padding:3px 10px;margin-top:8px}
+.badge.g{background:#e2f3e7;color:#1b6a34}.badge.y{background:#fdefc9;color:#7a4f00}
+.note{font-size:12.5px;color:#5b6068;margin-top:9px}
+.nt{text-transform:none}
+dl{display:grid;grid-template-columns:100px 1fr;column-gap:0;row-gap:3px;margin-top:10px;font-size:12.3px;line-height:1.27}
+dt{color:#5b6068}dd{font-weight:500;color:#15181d}
+[lang=en] dl,[lang=fr] dl,[lang=hi-Latn] dl{grid-template-columns:104px 1fr}
+[lang=fr] dl{grid-template-columns:110px 1fr}
+[dir=rtl] dl{grid-template-columns:96px 1fr;font-size:12.6px}
+.warnbox{background:#fdf0d6;border:2px solid #e3b14a;border-radius:12px;padding:16px 18px 18px;display:flex;gap:16px;color:#4a3300}
+.wi svg{width:30px;height:30px;color:#6b4a00;margin-top:4px}
+.warnbox h4{font-family:'Space Grotesk','Noto Kufi Arabic',sans-serif;font-size:17px;font-weight:700;color:#3b2a00}
+.warnbox p{font-size:12.6px;line-height:1.45;margin-top:4px}
+.langbox,.qrbox{background:#fff;border:2px solid #15181d;border-radius:12px;padding:14px 16px;display:flex;gap:16px;align-items:center}
+.qr{width:84px;height:84px;flex:none}.qr svg{width:100%;height:100%;display:block}
+.langbox p.langs{margin-top:6px}
+h6{font-family:'Space Grotesk','Noto Kufi Arabic',sans-serif;font-size:15.5px;font-weight:700;line-height:1.15;display:flex;align-items:center;gap:6px}
+.gl{color:#c8102e;display:inline-flex}.gl svg{width:17px;height:17px}
+.langbox p,.qrbox p{font-size:10.8px;color:#5b6068;line-height:1.4;margin-top:5px}
+.langbox p.langs{font-weight:600;color:#15181d;font-size:10.5px}
+footer{margin-top:auto;border-top:1.5px solid #d3d6db;padding-top:20px;display:grid;grid-template-columns:1fr 262px 268px;column-gap:16px;align-items:center}
+.ft{display:flex;flex-direction:column;gap:14px;padding-right:8px}
+.cols{margin-bottom:20px}
+footer h5{font-size:13px;font-weight:700;margin-bottom:4px}
+footer .f p{font-size:13px;line-height:1.5;color:#2b2f36}
+footer .qrbox{padding:14px 16px}
+footer .qrbox p,footer .langbox p{max-width:140px}
+.langbox,.qrbox{gap:13px;padding:14px}
+[dir=rtl] h6{font-size:14.5px;line-height:1.4}
+[dir=rtl] .langbox p.langs{direction:rtl;text-align:right}
+.langbox,.qrbox{height:126px}
+[dir=rtl] .cols{margin-bottom:14px}
+
+.page.orig{position:relative;padding:0;background:url(epi_es_original.jpg) 0 0/900px 1320px no-repeat}
+.patch{position:absolute;left:40px;top:1134px;width:536px;height:160px;background:#f5f6f8}
+.patch .ft{position:absolute;left:8px;top:26px;width:240px}
+.patch h5{font-size:13px;font-weight:700;margin-bottom:4px}
+.patch .f p{font-size:13px;line-height:1.5;color:#2b2f36}
+.patch .langbox{position:absolute;left:266px;top:14px;width:262px;height:123px}
+</style>
+</head>
+<body>
+<div class="page orig" role="img" aria-label="Tus EPI según tu vehículo">
+  <div class="patch">
+    <div class="ft"><div class="f"><h5>Uso obligatorio</h5><p>Casco y chaleco reflectante durante toda la jornada de reparto.</p></div>
+    <div class="f"><h5>¿EPI dañado?</h5><p>Avisa y te lo cambiamos.</p></div></div>
+    <div class="langbox"><div class="qr"><svg viewBox="0 0 29 29" shape-rendering="crispEdges"><path d="M0,0h1v1h-1zM1,0h1v1h-1zM2,0h1v1h-1zM3,0h1v1h-1zM4,0h1v1h-1zM5,0h1v1h-1zM6,0h1v1h-1zM10,0h1v1h-1zM16,0h1v1h-1zM17,0h1v1h-1zM18,0h1v1h-1zM19,0h1v1h-1zM20,0h1v1h-1zM22,0h1v1h-1zM23,0h1v1h-1zM24,0h1v1h-1zM25,0h1v1h-1zM26,0h1v1h-1zM27,0h1v1h-1zM28,0h1v1h-1zM0,1h1v1h-1zM6,1h1v1h-1zM9,1h1v1h-1zM10,1h1v1h-1zM12,1h1v1h-1zM14,1h1v1h-1zM15,1h1v1h-1zM16,1h1v1h-1zM18,1h1v1h-1zM22,1h1v1h-1zM28,1h1v1h-1zM0,2h1v1h-1zM2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM6,2h1v1h-1zM8,2h1v1h-1zM9,2h1v1h-1zM11,2h1v1h-1zM14,2h1v1h-1zM16,2h1v1h-1zM18,2h1v1h-1zM20,2h1v1h-1zM22,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM26,2h1v1h-1zM28,2h1v1h-1zM0,3h1v1h-1zM2,3h1v1h-1zM3,3h1v1h-1zM4,3h1v1h-1zM6,3h1v1h-1zM8,3h1v1h-1zM9,3h1v1h-1zM10,3h1v1h-1zM12,3h1v1h-1zM13,3h1v1h-1zM14,3h1v1h-1zM17,3h1v1h-1zM20,3h1v1h-1zM22,3h1v1h-1zM24,3h1v1h-1zM25,3h1v1h-1zM26,3h1v1h-1zM28,3h1v1h-1zM0,4h1v1h-1zM2,4h1v1h-1zM3,4h1v1h-1zM4,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM11,4h1v1h-1zM14,4h1v1h-1zM19,4h1v1h-1zM20,4h1v1h-1zM22,4h1v1h-1zM24,4h1v1h-1zM25,4h1v1h-1zM26,4h1v1h-1zM28,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM9,5h1v1h-1zM11,5h1v1h-1zM12,5h1v1h-1zM15,5h1v1h-1zM16,5h1v1h-1zM20,5h1v1h-1zM22,5h1v1h-1zM28,5h1v1h-1zM0,6h1v1h-1zM1,6h1v1h-1zM2,6h1v1h-1zM3,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM23,6h1v1h-1zM24,6h1v1h-1zM25,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM8,7h1v1h-1zM9,7h1v1h-1zM12,7h1v1h-1zM0,8h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM13,8h1v1h-1zM14,8h1v1h-1zM15,8h1v1h-1zM16,8h1v1h-1zM17,8h1v1h-1zM19,8h1v1h-1zM22,8h1v1h-1zM23,8h1v1h-1zM24,8h1v1h-1zM25,8h1v1h-1zM26,8h1v1h-1zM3,9h1v1h-1zM4,9h1v1h-1zM5,9h1v1h-1zM12,9h1v1h-1zM13,9h1v1h-1zM16,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM20,9h1v1h-1zM21,9h1v1h-1zM22,9h1v1h-1zM23,9h1v1h-1zM24,9h1v1h-1zM28,9h1v1h-1zM0,10h1v1h-1zM1,10h1v1h-1zM2,10h1v1h-1zM3,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM12,10h1v1h-1zM15,10h1v1h-1zM16,10h1v1h-1zM17,10h1v1h-1zM18,10h1v1h-1zM20,10h1v1h-1zM24,10h1v1h-1zM0,11h1v1h-1zM3,11h1v1h-1zM4,11h1v1h-1zM10,11h1v1h-1zM11,11h1v1h-1zM12,11h1v1h-1zM14,11h1v1h-1zM16,11h1v1h-1zM18,11h1v1h-1zM19,11h1v1h-1zM20,11h1v1h-1zM21,11h1v1h-1zM22,11h1v1h-1zM23,11h1v1h-1zM25,11h1v1h-1zM27,11h1v1h-1zM2,12h1v1h-1zM3,12h1v1h-1zM4,12h1v1h-1zM5,12h1v1h-1zM6,12h1v1h-1zM10,12h1v1h-1zM13,12h1v1h-1zM17,12h1v1h-1zM18,12h1v1h-1zM25,12h1v1h-1zM26,12h1v1h-1zM0,13h1v1h-1zM2,13h1v1h-1zM4,13h1v1h-1zM5,13h1v1h-1zM9,13h1v1h-1zM10,13h1v1h-1zM12,13h1v1h-1zM13,13h1v1h-1zM16,13h1v1h-1zM17,13h1v1h-1zM18,13h1v1h-1zM19,13h1v1h-1zM20,13h1v1h-1zM21,13h1v1h-1zM22,13h1v1h-1zM23,13h1v1h-1zM24,13h1v1h-1zM28,13h1v1h-1zM3,14h1v1h-1zM5,14h1v1h-1zM6,14h1v1h-1zM9,14h1v1h-1zM11,14h1v1h-1zM13,14h1v1h-1zM14,14h1v1h-1zM15,14h1v1h-1zM16,14h1v1h-1zM17,14h1v1h-1zM22,14h1v1h-1zM23,14h1v1h-1zM24,14h1v1h-1zM25,14h1v1h-1zM26,14h1v1h-1zM1,15h1v1h-1zM2,15h1v1h-1zM9,15h1v1h-1zM14,15h1v1h-1zM18,15h1v1h-1zM19,15h1v1h-1zM20,15h1v1h-1zM21,15h1v1h-1zM23,15h1v1h-1zM24,15h1v1h-1zM27,15h1v1h-1zM3,16h1v1h-1zM4,16h1v1h-1zM6,16h1v1h-1zM7,16h1v1h-1zM8,16h1v1h-1zM10,16h1v1h-1zM12,16h1v1h-1zM15,16h1v1h-1zM16,16h1v1h-1zM17,16h1v1h-1zM19,16h1v1h-1zM23,16h1v1h-1zM25,16h1v1h-1zM26,16h1v1h-1zM0,17h1v1h-1zM1,17h1v1h-1zM3,17h1v1h-1zM4,17h1v1h-1zM7,17h1v1h-1zM8,17h1v1h-1zM10,17h1v1h-1zM11,17h1v1h-1zM12,17h1v1h-1zM13,17h1v1h-1zM16,17h1v1h-1zM17,17h1v1h-1zM18,17h1v1h-1zM19,17h1v1h-1zM21,17h1v1h-1zM22,17h1v1h-1zM23,17h1v1h-1zM24,17h1v1h-1zM26,17h1v1h-1zM28,17h1v1h-1zM0,18h1v1h-1zM2,18h1v1h-1zM3,18h1v1h-1zM4,18h1v1h-1zM6,18h1v1h-1zM9,18h1v1h-1zM11,18h1v1h-1zM13,18h1v1h-1zM14,18h1v1h-1zM15,18h1v1h-1zM16,18h1v1h-1zM18,18h1v1h-1zM20,18h1v1h-1zM21,18h1v1h-1zM22,18h1v1h-1zM23,18h1v1h-1zM24,18h1v1h-1zM26,18h1v1h-1zM0,19h1v1h-1zM3,19h1v1h-1zM7,19h1v1h-1zM10,19h1v1h-1zM11,19h1v1h-1zM12,19h1v1h-1zM13,19h1v1h-1zM15,19h1v1h-1zM19,19h1v1h-1zM24,19h1v1h-1zM27,19h1v1h-1zM0,20h1v1h-1zM6,20h1v1h-1zM9,20h1v1h-1zM11,20h1v1h-1zM14,20h1v1h-1zM17,20h1v1h-1zM20,20h1v1h-1zM21,20h1v1h-1zM22,20h1v1h-1zM23,20h1v1h-1zM24,20h1v1h-1zM26,20h1v1h-1zM27,20h1v1h-1zM28,20h1v1h-1zM8,21h1v1h-1zM10,21h1v1h-1zM12,21h1v1h-1zM16,21h1v1h-1zM17,21h1v1h-1zM18,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM24,21h1v1h-1zM25,21h1v1h-1zM26,21h1v1h-1zM27,21h1v1h-1zM28,21h1v1h-1zM0,22h1v1h-1zM1,22h1v1h-1zM2,22h1v1h-1zM3,22h1v1h-1zM4,22h1v1h-1zM5,22h1v1h-1zM6,22h1v1h-1zM10,22h1v1h-1zM11,22h1v1h-1zM15,22h1v1h-1zM17,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM22,22h1v1h-1zM24,22h1v1h-1zM25,22h1v1h-1zM26,22h1v1h-1zM0,23h1v1h-1zM6,23h1v1h-1zM8,23h1v1h-1zM14,23h1v1h-1zM16,23h1v1h-1zM19,23h1v1h-1zM20,23h1v1h-1zM24,23h1v1h-1zM27,23h1v1h-1zM0,24h1v1h-1zM2,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM6,24h1v1h-1zM8,24h1v1h-1zM15,24h1v1h-1zM16,24h1v1h-1zM17,24h1v1h-1zM18,24h1v1h-1zM20,24h1v1h-1zM21,24h1v1h-1zM22,24h1v1h-1zM23,24h1v1h-1zM24,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM28,24h1v1h-1zM0,25h1v1h-1zM2,25h1v1h-1zM3,25h1v1h-1zM4,25h1v1h-1zM6,25h1v1h-1zM8,25h1v1h-1zM11,25h1v1h-1zM12,25h1v1h-1zM13,25h1v1h-1zM14,25h1v1h-1zM16,25h1v1h-1zM17,25h1v1h-1zM18,25h1v1h-1zM25,25h1v1h-1zM26,25h1v1h-1zM27,25h1v1h-1zM28,25h1v1h-1zM0,26h1v1h-1zM2,26h1v1h-1zM3,26h1v1h-1zM4,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM11,26h1v1h-1zM14,26h1v1h-1zM15,26h1v1h-1zM16,26h1v1h-1zM17,26h1v1h-1zM19,26h1v1h-1zM21,26h1v1h-1zM22,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1zM27,26h1v1h-1zM0,27h1v1h-1zM6,27h1v1h-1zM9,27h1v1h-1zM10,27h1v1h-1zM12,27h1v1h-1zM15,27h1v1h-1zM19,27h1v1h-1zM20,27h1v1h-1zM21,27h1v1h-1zM22,27h1v1h-1zM25,27h1v1h-1zM27,27h1v1h-1zM0,28h1v1h-1zM1,28h1v1h-1zM2,28h1v1h-1zM3,28h1v1h-1zM4,28h1v1h-1zM5,28h1v1h-1zM6,28h1v1h-1zM8,28h1v1h-1zM10,28h1v1h-1zM12,28h1v1h-1zM13,28h1v1h-1zM14,28h1v1h-1zM15,28h1v1h-1zM17,28h1v1h-1zM19,28h1v1h-1zM24,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1z" fill="#111"/></svg></div><div><h6>Otros idiomas</h6><p>Escanea y lee este cartel en tu idioma.</p><p class="langs" dir="ltr">ES · EN · FR · HI · AR</p></div></div>
+  </div>
+</div>
+</body>
+</html>
